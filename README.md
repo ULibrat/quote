@@ -4,6 +4,7 @@
 
 ### Ссылка на сайт - [Сайт](https://ulibrat.github.io/quote/)
 ### Ccылка на Figma - [Figma](https://www.figma.com/design/qiiegp1zGiG1dEvsryCvuk/html.to.design-%E2%80%94-by-%E2%80%B9div%E2%80%BARIOTS-%E2%80%94-Import-websites-to-Figma-designs--web-html-css---Community-?node-id=0-1&t=9G9rYZCSavFsAw03-1)
+### Ссылка на презентацию - [презентация](https://drive.google.com/file/d/1Ar5yfqsU0GFqjpfRmNcqvYxaFt8Swzf7/view?usp=drive_link)
 
 ## ✨ Возможности
 
